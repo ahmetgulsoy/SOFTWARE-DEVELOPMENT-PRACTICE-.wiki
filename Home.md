@@ -11,4 +11,4 @@ by trying different Git commands and workflows.
 ## Pages
 
 - [Git Experiments](Git-Experiments)
-- [Test](https://registration.boun.edu.tr/buis/Login.aspx)
+- [Test]
