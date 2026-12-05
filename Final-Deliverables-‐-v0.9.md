@@ -41,7 +41,6 @@ The application is developed using Spring Boot, Thymeleaf, PostgreSQL, and Cloud
 
 - [API Documentation](https://github.com/ahmetgulsoy/SOFTWARE-DEVELOPMENT-PRACTICE-/blob/main/deliverables/api/API%20Documentation.md)
 - [OpenAPI 3.0.3 Specification](https://github.com/ahmetgulsoy/SOFTWARE-DEVELOPMENT-PRACTICE-/blob/main/deliverables/api/openapi.json)
-- [Published Swagger UI](https://ahmetgulsoy.github.io/SOFTWARE-DEVELOPMENT-PRACTICE-/swagger/)
 
 The OpenAPI specification covers 65 HTTP operations.
 
