@@ -1,14 +1,17 @@
-# Software Development Practice Wiki
+# Indigenous Craft Platform
 
-This Wiki contains notes and practical experiments about
-Git, GitHub and software development practices.
+Welcome to the Indigenous Craft Platform project Wiki.
 
-## Purpose
+**Course:** Software Development Practice  
+**Current Release:** v0.9
 
-The purpose of this Wiki is to document what I learn
-by trying different Git commands and workflows.
+## Project Documentation
 
-## Pages
-
+- [Final Deliverables - v0.9](Final-Deliverables---v0.9)
 - [Git Experiments](Git-Experiments)
-- [Test]
+
+## Quick Access
+
+- [Source Code Repository](https://github.com/ahmetgulsoy/SOFTWARE-DEVELOPMENT-PRACTICE-)
+- [Live Application](https://indigenous-craft-platform.onrender.com)
+- [Swagger UI](https://ahmetgulsoy.github.io/SOFTWARE-DEVELOPMENT-PRACTICE-/swagger/)
