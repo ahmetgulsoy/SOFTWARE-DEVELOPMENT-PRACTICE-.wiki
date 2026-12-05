@@ -7,8 +7,8 @@ Welcome to the Indigenous Craft Platform project Wiki.
 
 ## Project Documentation
 
-- [Final Deliverables - v0.9](Final-Deliverables---v0.9)
-- [Git Experiments](Git-Experiments)
+- [[Final Deliverables - v0.9]]
+- [[Git Experiments]]
 
 ## Quick Access
 
