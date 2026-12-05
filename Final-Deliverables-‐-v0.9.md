@@ -48,13 +48,6 @@ The OpenAPI specification covers 65 HTTP operations.
 
 - [Test Plan and Results](https://github.com/ahmetgulsoy/SOFTWARE-DEVELOPMENT-PRACTICE-/blob/main/deliverables/testing/Test_Plan_and_Results.md)
 
-Automated test results:
-
-- Total tests: 86
-- Passed: 86
-- Failures: 0
-- Errors: 0
-- Skipped: 0
 
 ### 3.5 Deployment and Setup
 
