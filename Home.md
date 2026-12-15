@@ -1,4 +1,4 @@
-# Indigenous Craft Platform
+# Indigenous-Craft Platform
 
 Welcome to the Indigenous Craft Platform project Wiki.
 
